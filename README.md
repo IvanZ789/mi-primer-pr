@@ -1,8 +1,8 @@
 # Mi primer PR
 
-Este es un repositorio de practica para aprender el flujo de Pull Requests en GitHub.
+Este es un repositorio de práctica para aprender el flujo de Pull Requests en GitHub.
 
-## Como usar este proyecto
+## Cómo usar este proyecto
 
 1. Clona el repositorio
 2. Crea una rama nueva
